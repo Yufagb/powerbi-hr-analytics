@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Banco Aurum RH"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "825eb4e5-897b-4bb3-89bf-2d99d34c2ce6"
+  }
+}

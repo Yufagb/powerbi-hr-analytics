@@ -1,0 +1,589 @@
+{
+  "config": "{\"version\": \"5.43\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU06\", \"version\": \"5.55\", \"type\": 2}, \"customTheme\": {\"name\": \"BancoAurum.json\", \"version\": \"5.55\", \"type\": 1}}, \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true, \"linguisticSchemaSyncVersion\": 0, \"settings\": {\"useNewFilterPaneExperience\": true, \"allowChangeFilterTypes\": true, \"useStylableVisualContainerHeader\": true}}",
+  "layoutOptimization": 0,
+  "publicCustomVisuals": [],
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "name": "RegisteredResources",
+        "type": 1,
+        "items": [
+          {
+            "name": "BancoAurum.json",
+            "path": "BancoAurum.json",
+            "type": 202
+          }
+        ]
+      }
+    },
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "name": "SharedResources",
+        "type": 2,
+        "items": [
+          {
+            "name": "CY24SU06",
+            "path": "BaseThemes/CY24SU06.json",
+            "type": 201
+          }
+        ]
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{\"visibility\": 0}",
+      "displayName": "Resumen Ejecutivo",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "ReportSection1",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 24,
+          "y": 8,
+          "z": 1,
+          "width": 720,
+          "height": 34,
+          "config": "{\"name\": \"v1000\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 8, \"z\": 1, \"width\": 720, \"height\": 34, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"BANCO AURUM  ·  \", \"textStyle\": {\"fontSize\": \"15pt\", \"fontWeight\": \"bold\", \"color\": \"#C9A227\"}}, {\"value\": \"Panorama de Capital Humano\", \"textStyle\": {\"fontSize\": \"15pt\", \"fontWeight\": \"bold\", \"color\": \"#14213D\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 40,
+          "z": 2,
+          "width": 856,
+          "height": 34,
+          "config": "{\"name\": \"v1001\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 40, \"z\": 2, \"width\": 856, \"height\": 34, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"La plantilla creció ~7% en tres años. Tras el pico de rotación de 2024 (25%), el programa «Retención Aurum» la redujo a niveles de un dígito alto en 2026.\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6478\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 898,
+          "y": 8,
+          "z": 3,
+          "width": 172,
+          "height": 64,
+          "config": "{\"name\": \"v1002\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 898, \"y\": 8, \"z\": 3, \"width\": 172, \"height\": 64, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimFecha.Año\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimFecha\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Año\"}, \"Name\": \"DimFecha.Año\", \"NativeReferenceName\": \"Año\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Año'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#14213D'\"}}}}}}}], \"general\": [{\"properties\": {\"outlineColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D8DCE8'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1082,
+          "y": 8,
+          "z": 4,
+          "width": 174,
+          "height": 64,
+          "config": "{\"name\": \"v1003\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1082, \"y\": 8, \"z\": 4, \"width\": 174, \"height\": 64, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimDepartamento.Departamento\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimDepartamento\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Departamento\"}, \"Name\": \"DimDepartamento.Departamento\", \"NativeReferenceName\": \"Departamento\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Departamento'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#14213D'\"}}}}}}}], \"general\": [{\"properties\": {\"outlineColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D8DCE8'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 76,
+          "z": 10,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1004\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 76, \"z\": 10, \"width\": 236, \"height\": 92, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Headcount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Headcount\"}, \"Name\": \"Medidas.Headcount\", \"NativeReferenceName\": \"Headcount\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 272,
+          "y": 76,
+          "z": 11,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1005\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 272, \"y\": 76, \"z\": 11, \"width\": 236, \"height\": 92, \"tabOrder\": 11}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Contrataciones\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Contrataciones\"}, \"Name\": \"Medidas.Contrataciones\", \"NativeReferenceName\": \"Contrataciones\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 520,
+          "y": 76,
+          "z": 12,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1006\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 520, \"y\": 76, \"z\": 12, \"width\": 236, \"height\": 92, \"tabOrder\": 12}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Bajas\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Bajas\"}, \"Name\": \"Medidas.Bajas\", \"NativeReferenceName\": \"Bajas\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 768,
+          "y": 76,
+          "z": 13,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1007\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 768, \"y\": 76, \"z\": 13, \"width\": 236, \"height\": 92, \"tabOrder\": 13}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Rotación Anualizada %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Rotación Anualizada %\"}, \"Name\": \"Medidas.Rotación Anualizada %\", \"NativeReferenceName\": \"Rotación Anualizada %\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1016,
+          "y": 76,
+          "z": 14,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1008\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1016, \"y\": 76, \"z\": 14, \"width\": 236, \"height\": 92, \"tabOrder\": 14}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.eNPS\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"eNPS\"}, \"Name\": \"Medidas.eNPS\", \"NativeReferenceName\": \"eNPS\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 180,
+          "z": 20,
+          "width": 616,
+          "height": 254,
+          "config": "{\"name\": \"v1009\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 180, \"z\": 20, \"width\": 616, \"height\": 254, \"tabOrder\": 20}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimFecha.MesInicio\"}], \"Y\": [{\"queryRef\": \"Medidas.Headcount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimFecha\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MesInicio\"}, \"Name\": \"DimFecha.MesInicio\", \"NativeReferenceName\": \"MesInicio\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headcount\"}, \"Name\": \"Medidas.Headcount\", \"NativeReferenceName\": \"Headcount\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MesInicio\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"categoryAxis\": [{\"properties\": {\"axisType\": {\"expr\": {\"Literal\": {\"Value\": \"'Continuous'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Evolución mensual del headcount'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 652,
+          "y": 180,
+          "z": 21,
+          "width": 372,
+          "height": 254,
+          "config": "{\"name\": \"v1010\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 652, \"y\": 180, \"z\": 21, \"width\": 372, \"height\": 254, \"tabOrder\": 21}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimDepartamento.Departamento\"}], \"Y\": [{\"queryRef\": \"Medidas.Headcount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimDepartamento\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Departamento\"}, \"Name\": \"DimDepartamento.Departamento\", \"NativeReferenceName\": \"Departamento\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headcount\"}, \"Name\": \"Medidas.Headcount\", \"NativeReferenceName\": \"Headcount\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headcount\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Headcount por departamento'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1036,
+          "y": 180,
+          "z": 22,
+          "width": 220,
+          "height": 254,
+          "config": "{\"name\": \"v1011\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1036, \"y\": 180, \"z\": 22, \"width\": 220, \"height\": 254, \"tabOrder\": 22}}], \"singleVisual\": {\"visualType\": \"donutChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Empleados.Genero\"}], \"Y\": [{\"queryRef\": \"Medidas.Headcount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Empleados\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Genero\"}, \"Name\": \"Empleados.Genero\", \"NativeReferenceName\": \"Genero\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headcount\"}, \"Name\": \"Medidas.Headcount\", \"NativeReferenceName\": \"Headcount\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"labels\": [{\"properties\": {\"labelStyle\": {\"expr\": {\"Literal\": {\"Value\": \"'Category, percent of total'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Distribución por género'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 446,
+          "z": 23,
+          "width": 616,
+          "height": 254,
+          "config": "{\"name\": \"v1012\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 446, \"z\": 23, \"width\": 616, \"height\": 254, \"tabOrder\": 23}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimFecha.MesInicio\"}], \"Y\": [{\"queryRef\": \"Medidas.Contrataciones\"}, {\"queryRef\": \"Medidas.Bajas\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimFecha\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MesInicio\"}, \"Name\": \"DimFecha.MesInicio\", \"NativeReferenceName\": \"MesInicio\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Contrataciones\"}, \"Name\": \"Medidas.Contrataciones\", \"NativeReferenceName\": \"Contrataciones\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Bajas\"}, \"Name\": \"Medidas.Bajas\", \"NativeReferenceName\": \"Bajas\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MesInicio\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"categoryAxis\": [{\"properties\": {\"axisType\": {\"expr\": {\"Literal\": {\"Value\": \"'Continuous'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Contrataciones vs. bajas por mes'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 652,
+          "y": 446,
+          "z": 24,
+          "width": 372,
+          "height": 254,
+          "config": "{\"name\": \"v1013\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 652, \"y\": 446, \"z\": 24, \"width\": 372, \"height\": 254, \"tabOrder\": 24}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Empleados.Ubicacion\"}], \"Y\": [{\"queryRef\": \"Medidas.Headcount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Empleados\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Ubicacion\"}, \"Name\": \"Empleados.Ubicacion\", \"NativeReferenceName\": \"Ubicacion\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headcount\"}, \"Name\": \"Medidas.Headcount\", \"NativeReferenceName\": \"Headcount\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headcount\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Headcount por ubicación'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1036,
+          "y": 446,
+          "z": 25,
+          "width": 220,
+          "height": 254,
+          "config": "{\"name\": \"v1014\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1036, \"y\": 446, \"z\": 25, \"width\": 220, \"height\": 254, \"tabOrder\": 25}}], \"singleVisual\": {\"visualType\": \"multiRowCard\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Edad Promedio\"}, {\"queryRef\": \"Medidas.Antigüedad Promedio\"}, {\"queryRef\": \"Medidas.% Mujeres\"}, {\"queryRef\": \"Medidas.Salario Promedio\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Edad Promedio\"}, \"Name\": \"Medidas.Edad Promedio\", \"NativeReferenceName\": \"Edad Promedio\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Antigüedad Promedio\"}, \"Name\": \"Medidas.Antigüedad Promedio\", \"NativeReferenceName\": \"Antigüedad Promedio\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"% Mujeres\"}, \"Name\": \"Medidas.% Mujeres\", \"NativeReferenceName\": \"% Mujeres\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Salario Promedio\"}, \"Name\": \"Medidas.Salario Promedio\", \"NativeReferenceName\": \"Salario Promedio\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Perfil de la plantilla'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "config": "{\"visibility\": 0}",
+      "displayName": "Rotación y Retención",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "ReportSection2",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "x": 24,
+          "y": 8,
+          "z": 1,
+          "width": 720,
+          "height": 34,
+          "config": "{\"name\": \"v1015\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 8, \"z\": 1, \"width\": 720, \"height\": 34, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"BANCO AURUM  ·  \", \"textStyle\": {\"fontSize\": \"15pt\", \"fontWeight\": \"bold\", \"color\": \"#C9A227\"}}, {\"value\": \"Rotación y Retención\", \"textStyle\": {\"fontSize\": \"15pt\", \"fontWeight\": \"bold\", \"color\": \"#14213D\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 40,
+          "z": 2,
+          "width": 856,
+          "height": 34,
+          "config": "{\"name\": \"v1016\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 40, \"z\": 2, \"width\": 856, \"height\": 34, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"2024 concentró la fuga de talento —72% voluntaria, impulsada por mejores ofertas—. Banca Digital, Atención a Clientes y Tecnología siguen siendo los focos rojos.\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6478\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 898,
+          "y": 8,
+          "z": 3,
+          "width": 172,
+          "height": 64,
+          "config": "{\"name\": \"v1017\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 898, \"y\": 8, \"z\": 3, \"width\": 172, \"height\": 64, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimFecha.Año\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimFecha\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Año\"}, \"Name\": \"DimFecha.Año\", \"NativeReferenceName\": \"Año\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Año'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#14213D'\"}}}}}}}], \"general\": [{\"properties\": {\"outlineColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D8DCE8'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1082,
+          "y": 8,
+          "z": 4,
+          "width": 174,
+          "height": 64,
+          "config": "{\"name\": \"v1018\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1082, \"y\": 8, \"z\": 4, \"width\": 174, \"height\": 64, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimDepartamento.Departamento\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimDepartamento\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Departamento\"}, \"Name\": \"DimDepartamento.Departamento\", \"NativeReferenceName\": \"Departamento\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Departamento'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#14213D'\"}}}}}}}], \"general\": [{\"properties\": {\"outlineColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D8DCE8'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 76,
+          "z": 10,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1019\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 76, \"z\": 10, \"width\": 236, \"height\": 92, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Bajas\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Bajas\"}, \"Name\": \"Medidas.Bajas\", \"NativeReferenceName\": \"Bajas\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 272,
+          "y": 76,
+          "z": 11,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1020\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 272, \"y\": 76, \"z\": 11, \"width\": 236, \"height\": 92, \"tabOrder\": 11}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Bajas Voluntarias\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Bajas Voluntarias\"}, \"Name\": \"Medidas.Bajas Voluntarias\", \"NativeReferenceName\": \"Bajas Voluntarias\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 520,
+          "y": 76,
+          "z": 12,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1021\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 520, \"y\": 76, \"z\": 12, \"width\": 236, \"height\": 92, \"tabOrder\": 12}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.% Bajas Voluntarias\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"% Bajas Voluntarias\"}, \"Name\": \"Medidas.% Bajas Voluntarias\", \"NativeReferenceName\": \"% Bajas Voluntarias\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 768,
+          "y": 76,
+          "z": 13,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1022\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 768, \"y\": 76, \"z\": 13, \"width\": 236, \"height\": 92, \"tabOrder\": 13}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Rotación Anualizada %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Rotación Anualizada %\"}, \"Name\": \"Medidas.Rotación Anualizada %\", \"NativeReferenceName\": \"Rotación Anualizada %\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1016,
+          "y": 76,
+          "z": 14,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1023\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1016, \"y\": 76, \"z\": 14, \"width\": 236, \"height\": 92, \"tabOrder\": 14}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Crecimiento Neto\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Crecimiento Neto\"}, \"Name\": \"Medidas.Crecimiento Neto\", \"NativeReferenceName\": \"Crecimiento Neto\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 180,
+          "z": 20,
+          "width": 616,
+          "height": 254,
+          "config": "{\"name\": \"v1024\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 180, \"z\": 20, \"width\": 616, \"height\": 254, \"tabOrder\": 20}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimFecha.MesInicio\"}], \"Y\": [{\"queryRef\": \"Medidas.Rotación %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimFecha\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MesInicio\"}, \"Name\": \"DimFecha.MesInicio\", \"NativeReferenceName\": \"MesInicio\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Rotación %\"}, \"Name\": \"Medidas.Rotación %\", \"NativeReferenceName\": \"Rotación %\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MesInicio\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"categoryAxis\": [{\"properties\": {\"axisType\": {\"expr\": {\"Literal\": {\"Value\": \"'Continuous'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Rotación mensual'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 652,
+          "y": 180,
+          "z": 21,
+          "width": 604,
+          "height": 254,
+          "config": "{\"name\": \"v1025\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 652, \"y\": 180, \"z\": 21, \"width\": 604, \"height\": 254, \"tabOrder\": 21}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimFecha.MesInicio\"}], \"Series\": [{\"queryRef\": \"Empleados.TipoBaja\"}], \"Y\": [{\"queryRef\": \"Medidas.Bajas\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimFecha\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Empleados\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MesInicio\"}, \"Name\": \"DimFecha.MesInicio\", \"NativeReferenceName\": \"MesInicio\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"TipoBaja\"}, \"Name\": \"Empleados.TipoBaja\", \"NativeReferenceName\": \"TipoBaja\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Bajas\"}, \"Name\": \"Medidas.Bajas\", \"NativeReferenceName\": \"Bajas\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MesInicio\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"categoryAxis\": [{\"properties\": {\"axisType\": {\"expr\": {\"Literal\": {\"Value\": \"'Continuous'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Bajas por mes y tipo'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 446,
+          "z": 22,
+          "width": 402,
+          "height": 254,
+          "config": "{\"name\": \"v1026\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 446, \"z\": 22, \"width\": 402, \"height\": 254, \"tabOrder\": 22}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Empleados.MotivoBaja\"}], \"Y\": [{\"queryRef\": \"Medidas.Bajas\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Empleados\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MotivoBaja\"}, \"Name\": \"Empleados.MotivoBaja\", \"NativeReferenceName\": \"MotivoBaja\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Bajas\"}, \"Name\": \"Medidas.Bajas\", \"NativeReferenceName\": \"Bajas\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Bajas\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Motivos de salida'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 438,
+          "y": 446,
+          "z": 23,
+          "width": 402,
+          "height": 254,
+          "config": "{\"name\": \"v1027\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 438, \"y\": 446, \"z\": 23, \"width\": 402, \"height\": 254, \"tabOrder\": 23}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimDepartamento.Departamento\"}], \"Y\": [{\"queryRef\": \"Medidas.Rotación Anualizada %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimDepartamento\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Departamento\"}, \"Name\": \"DimDepartamento.Departamento\", \"NativeReferenceName\": \"Departamento\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Rotación Anualizada %\"}, \"Name\": \"Medidas.Rotación Anualizada %\", \"NativeReferenceName\": \"Rotación Anualizada %\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Rotación Anualizada %\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Rotación anualizada por departamento'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 852,
+          "y": 446,
+          "z": 24,
+          "width": 404,
+          "height": 254,
+          "config": "{\"name\": \"v1028\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 852, \"y\": 446, \"z\": 24, \"width\": 404, \"height\": 254, \"tabOrder\": 24}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"DimDepartamento.Departamento\"}, {\"queryRef\": \"Medidas.Headcount\"}, {\"queryRef\": \"Medidas.Contrataciones\"}, {\"queryRef\": \"Medidas.Bajas\"}, {\"queryRef\": \"Medidas.Rotación Anualizada %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimDepartamento\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Departamento\"}, \"Name\": \"DimDepartamento.Departamento\", \"NativeReferenceName\": \"Departamento\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headcount\"}, \"Name\": \"Medidas.Headcount\", \"NativeReferenceName\": \"Headcount\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Contrataciones\"}, \"Name\": \"Medidas.Contrataciones\", \"NativeReferenceName\": \"Contrataciones\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Bajas\"}, \"Name\": \"Medidas.Bajas\", \"NativeReferenceName\": \"Bajas\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Rotación Anualizada %\"}, \"Name\": \"Medidas.Rotación Anualizada %\", \"NativeReferenceName\": \"Rotación Anualizada %\"}]}, \"drillFilterOtherVisuals\": true, \"columnProperties\": {\"Medidas.Headcount\": {\"displayName\": \"HC\"}, \"Medidas.Contrataciones\": {\"displayName\": \"Altas\"}, \"Medidas.Rotación Anualizada %\": {\"displayName\": \"Rot. anual\"}}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Detalle por departamento'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "config": "{\"visibility\": 0}",
+      "displayName": "Talento y Demografía",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "ReportSection3",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "x": 24,
+          "y": 8,
+          "z": 1,
+          "width": 720,
+          "height": 34,
+          "config": "{\"name\": \"v1029\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 8, \"z\": 1, \"width\": 720, \"height\": 34, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"BANCO AURUM  ·  \", \"textStyle\": {\"fontSize\": \"15pt\", \"fontWeight\": \"bold\", \"color\": \"#C9A227\"}}, {\"value\": \"Talento y Demografía\", \"textStyle\": {\"fontSize\": \"15pt\", \"fontWeight\": \"bold\", \"color\": \"#14213D\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 40,
+          "z": 2,
+          "width": 856,
+          "height": 34,
+          "config": "{\"name\": \"v1030\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 40, \"z\": 2, \"width\": 856, \"height\": 34, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Plantilla joven (63% menor de 45 años) con paridad de género global, aunque Tecnología sigue por debajo del 35% de mujeres. La antigüedad promedio es de 6 años.\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6478\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 898,
+          "y": 8,
+          "z": 3,
+          "width": 172,
+          "height": 64,
+          "config": "{\"name\": \"v1031\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 898, \"y\": 8, \"z\": 3, \"width\": 172, \"height\": 64, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimFecha.Año\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimFecha\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Año\"}, \"Name\": \"DimFecha.Año\", \"NativeReferenceName\": \"Año\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Año'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#14213D'\"}}}}}}}], \"general\": [{\"properties\": {\"outlineColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D8DCE8'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1082,
+          "y": 8,
+          "z": 4,
+          "width": 174,
+          "height": 64,
+          "config": "{\"name\": \"v1032\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1082, \"y\": 8, \"z\": 4, \"width\": 174, \"height\": 64, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimDepartamento.Departamento\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimDepartamento\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Departamento\"}, \"Name\": \"DimDepartamento.Departamento\", \"NativeReferenceName\": \"Departamento\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Departamento'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#14213D'\"}}}}}}}], \"general\": [{\"properties\": {\"outlineColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D8DCE8'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 76,
+          "z": 10,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1033\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 76, \"z\": 10, \"width\": 236, \"height\": 92, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Headcount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Headcount\"}, \"Name\": \"Medidas.Headcount\", \"NativeReferenceName\": \"Headcount\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 272,
+          "y": 76,
+          "z": 11,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1034\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 272, \"y\": 76, \"z\": 11, \"width\": 236, \"height\": 92, \"tabOrder\": 11}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Edad Promedio\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Edad Promedio\"}, \"Name\": \"Medidas.Edad Promedio\", \"NativeReferenceName\": \"Edad Promedio\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 520,
+          "y": 76,
+          "z": 12,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1035\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 520, \"y\": 76, \"z\": 12, \"width\": 236, \"height\": 92, \"tabOrder\": 12}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Antigüedad Promedio\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Antigüedad Promedio\"}, \"Name\": \"Medidas.Antigüedad Promedio\", \"NativeReferenceName\": \"Antigüedad Promedio\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 768,
+          "y": 76,
+          "z": 13,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1036\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 768, \"y\": 76, \"z\": 13, \"width\": 236, \"height\": 92, \"tabOrder\": 13}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.% Mujeres\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"% Mujeres\"}, \"Name\": \"Medidas.% Mujeres\", \"NativeReferenceName\": \"% Mujeres\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1016,
+          "y": 76,
+          "z": 14,
+          "width": 236,
+          "height": 92,
+          "config": "{\"name\": \"v1037\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1016, \"y\": 76, \"z\": 14, \"width\": 236, \"height\": 92, \"tabOrder\": 14}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Salario Promedio\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Salario Promedio\"}, \"Name\": \"Medidas.Salario Promedio\", \"NativeReferenceName\": \"Salario Promedio\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 180,
+          "z": 20,
+          "width": 402,
+          "height": 254,
+          "config": "{\"name\": \"v1038\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 180, \"z\": 20, \"width\": 402, \"height\": 254, \"tabOrder\": 20}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Empleados.RangoEdad\"}], \"Y\": [{\"queryRef\": \"Medidas.Headcount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Empleados\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"RangoEdad\"}, \"Name\": \"Empleados.RangoEdad\", \"NativeReferenceName\": \"RangoEdad\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headcount\"}, \"Name\": \"Medidas.Headcount\", \"NativeReferenceName\": \"Headcount\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"RangoEdad\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Pirámide de edad'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 438,
+          "y": 180,
+          "z": 21,
+          "width": 402,
+          "height": 254,
+          "config": "{\"name\": \"v1039\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 438, \"y\": 180, \"z\": 21, \"width\": 402, \"height\": 254, \"tabOrder\": 21}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Empleados.RangoAntiguedad\"}], \"Y\": [{\"queryRef\": \"Medidas.Headcount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Empleados\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"RangoAntiguedad\"}, \"Name\": \"Empleados.RangoAntiguedad\", \"NativeReferenceName\": \"RangoAntiguedad\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headcount\"}, \"Name\": \"Medidas.Headcount\", \"NativeReferenceName\": \"Headcount\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"RangoAntiguedad\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Antigüedad en el banco'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 852,
+          "y": 180,
+          "z": 22,
+          "width": 404,
+          "height": 254,
+          "config": "{\"name\": \"v1040\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 852, \"y\": 180, \"z\": 22, \"width\": 404, \"height\": 254, \"tabOrder\": 22}}], \"singleVisual\": {\"visualType\": \"donutChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Empleados.Nivel\"}], \"Y\": [{\"queryRef\": \"Medidas.Headcount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Empleados\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Nivel\"}, \"Name\": \"Empleados.Nivel\", \"NativeReferenceName\": \"Nivel\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headcount\"}, \"Name\": \"Medidas.Headcount\", \"NativeReferenceName\": \"Headcount\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Estructura por nivel'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 446,
+          "z": 23,
+          "width": 616,
+          "height": 254,
+          "config": "{\"name\": \"v1041\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 446, \"z\": 23, \"width\": 616, \"height\": 254, \"tabOrder\": 23}}], \"singleVisual\": {\"visualType\": \"hundredPercentStackedBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimDepartamento.Departamento\"}], \"Series\": [{\"queryRef\": \"Empleados.Genero\"}], \"Y\": [{\"queryRef\": \"Medidas.Headcount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimDepartamento\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Empleados\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Departamento\"}, \"Name\": \"DimDepartamento.Departamento\", \"NativeReferenceName\": \"Departamento\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Genero\"}, \"Name\": \"Empleados.Genero\", \"NativeReferenceName\": \"Genero\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Headcount\"}, \"Name\": \"Medidas.Headcount\", \"NativeReferenceName\": \"Headcount\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Equidad de género por departamento'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 652,
+          "y": 446,
+          "z": 24,
+          "width": 300,
+          "height": 254,
+          "config": "{\"name\": \"v1042\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 652, \"y\": 446, \"z\": 24, \"width\": 300, \"height\": 254, \"tabOrder\": 24}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Empleados.Nivel\"}], \"Y\": [{\"queryRef\": \"Medidas.Salario Promedio\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Empleados\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Nivel\"}, \"Name\": \"Empleados.Nivel\", \"NativeReferenceName\": \"Nivel\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Salario Promedio\"}, \"Name\": \"Medidas.Salario Promedio\", \"NativeReferenceName\": \"Salario Promedio\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Salario Promedio\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"valueAxis\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1000D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Salario promedio por nivel'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 964,
+          "y": 446,
+          "z": 25,
+          "width": 292,
+          "height": 254,
+          "config": "{\"name\": \"v1043\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 964, \"y\": 446, \"z\": 25, \"width\": 292, \"height\": 254, \"tabOrder\": 25}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Empleados.Desempeno\"}], \"Y\": [{\"queryRef\": \"Medidas.Headcount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Empleados\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Desempeno\"}, \"Name\": \"Empleados.Desempeno\", \"NativeReferenceName\": \"Desempeno\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headcount\"}, \"Name\": \"Medidas.Headcount\", \"NativeReferenceName\": \"Headcount\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Desempeno\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"categoryAxis\": [{\"properties\": {\"axisType\": {\"expr\": {\"Literal\": {\"Value\": \"'Categorical'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Distribución de desempeño'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "config": "{\"visibility\": 0}",
+      "displayName": "Clima y Ausentismo",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "name": "ReportSection4",
+      "ordinal": 3,
+      "visualContainers": [
+        {
+          "x": 24,
+          "y": 8,
+          "z": 1,
+          "width": 720,
+          "height": 34,
+          "config": "{\"name\": \"v1044\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 8, \"z\": 1, \"width\": 720, \"height\": 34, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"BANCO AURUM  ·  \", \"textStyle\": {\"fontSize\": \"15pt\", \"fontWeight\": \"bold\", \"color\": \"#C9A227\"}}, {\"value\": \"Clima Laboral y Ausentismo\", \"textStyle\": {\"fontSize\": \"15pt\", \"fontWeight\": \"bold\", \"color\": \"#14213D\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 40,
+          "z": 2,
+          "width": 856,
+          "height": 34,
+          "config": "{\"name\": \"v1045\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 40, \"z\": 2, \"width\": 856, \"height\": 34, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"El eNPS pasó de +4 (2023) a más de +25 en 2026. Compensación sigue siendo la dimensión peor evaluada; el ausentismo se mantiene bajo control (~2.3%).\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6478\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 898,
+          "y": 8,
+          "z": 3,
+          "width": 172,
+          "height": 64,
+          "config": "{\"name\": \"v1046\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 898, \"y\": 8, \"z\": 3, \"width\": 172, \"height\": 64, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimFecha.Año\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimFecha\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Año\"}, \"Name\": \"DimFecha.Año\", \"NativeReferenceName\": \"Año\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Año'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#14213D'\"}}}}}}}], \"general\": [{\"properties\": {\"outlineColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D8DCE8'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1082,
+          "y": 8,
+          "z": 4,
+          "width": 174,
+          "height": 64,
+          "config": "{\"name\": \"v1047\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1082, \"y\": 8, \"z\": 4, \"width\": 174, \"height\": 64, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"DimDepartamento.Departamento\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimDepartamento\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Departamento\"}, \"Name\": \"DimDepartamento.Departamento\", \"NativeReferenceName\": \"Departamento\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Departamento'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#14213D'\"}}}}}}}], \"general\": [{\"properties\": {\"outlineColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D8DCE8'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 76,
+          "z": 10,
+          "width": 299,
+          "height": 92,
+          "config": "{\"name\": \"v1048\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 76, \"z\": 10, \"width\": 299, \"height\": 92, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.eNPS\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"eNPS\"}, \"Name\": \"Medidas.eNPS\", \"NativeReferenceName\": \"eNPS\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 335,
+          "y": 76,
+          "z": 11,
+          "width": 299,
+          "height": 92,
+          "config": "{\"name\": \"v1049\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 335, \"y\": 76, \"z\": 11, \"width\": 299, \"height\": 92, \"tabOrder\": 11}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Puntaje Clima\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Puntaje Clima\"}, \"Name\": \"Medidas.Puntaje Clima\", \"NativeReferenceName\": \"Puntaje Clima\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 646,
+          "y": 76,
+          "z": 12,
+          "width": 299,
+          "height": 92,
+          "config": "{\"name\": \"v1050\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 76, \"z\": 12, \"width\": 299, \"height\": 92, \"tabOrder\": 12}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Ausentismo %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Ausentismo %\"}, \"Name\": \"Medidas.Ausentismo %\", \"NativeReferenceName\": \"Ausentismo %\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 957,
+          "y": 76,
+          "z": 13,
+          "width": 299,
+          "height": 92,
+          "config": "{\"name\": \"v1051\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 957, \"y\": 76, \"z\": 13, \"width\": 299, \"height\": 92, \"tabOrder\": 13}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Desempeño Promedio\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Desempeño Promedio\"}, \"Name\": \"Medidas.Desempeño Promedio\", \"NativeReferenceName\": \"Desempeño Promedio\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 180,
+          "z": 20,
+          "width": 616,
+          "height": 254,
+          "config": "{\"name\": \"v1052\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 180, \"z\": 20, \"width\": 616, \"height\": 254, \"tabOrder\": 20}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimFecha.Trimestre\"}], \"Y\": [{\"queryRef\": \"Medidas.eNPS\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimFecha\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Trimestre\"}, \"Name\": \"DimFecha.Trimestre\", \"NativeReferenceName\": \"Trimestre\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"eNPS\"}, \"Name\": \"Medidas.eNPS\", \"NativeReferenceName\": \"eNPS\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Trimestre\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Evolución trimestral del eNPS'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 652,
+          "y": 180,
+          "z": 21,
+          "width": 604,
+          "height": 254,
+          "config": "{\"name\": \"v1053\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 652, \"y\": 180, \"z\": 21, \"width\": 604, \"height\": 254, \"tabOrder\": 21}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Encuesta.Dimension\"}], \"Y\": [{\"queryRef\": \"Medidas.Puntaje Clima\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Encuesta\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Dimension\"}, \"Name\": \"Encuesta.Dimension\", \"NativeReferenceName\": \"Dimension\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Puntaje Clima\"}, \"Name\": \"Medidas.Puntaje Clima\", \"NativeReferenceName\": \"Puntaje Clima\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Puntaje Clima\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Clima por dimensión (0-100)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 446,
+          "z": 22,
+          "width": 616,
+          "height": 254,
+          "config": "{\"name\": \"v1054\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 446, \"z\": 22, \"width\": 616, \"height\": 254, \"tabOrder\": 22}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimFecha.MesInicio\"}], \"Y\": [{\"queryRef\": \"Medidas.Ausentismo %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimFecha\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MesInicio\"}, \"Name\": \"DimFecha.MesInicio\", \"NativeReferenceName\": \"MesInicio\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Ausentismo %\"}, \"Name\": \"Medidas.Ausentismo %\", \"NativeReferenceName\": \"Ausentismo %\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MesInicio\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"categoryAxis\": [{\"properties\": {\"axisType\": {\"expr\": {\"Literal\": {\"Value\": \"'Continuous'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Ausentismo mensual'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 652,
+          "y": 446,
+          "z": 23,
+          "width": 604,
+          "height": 254,
+          "config": "{\"name\": \"v1055\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 652, \"y\": 446, \"z\": 23, \"width\": 604, \"height\": 254, \"tabOrder\": 23}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"DimDepartamento.Departamento\"}], \"Y\": [{\"queryRef\": \"Medidas.Ausentismo %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"DimDepartamento\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Departamento\"}, \"Name\": \"DimDepartamento.Departamento\", \"NativeReferenceName\": \"Departamento\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Ausentismo %\"}, \"Name\": \"Medidas.Ausentismo %\", \"NativeReferenceName\": \"Ausentismo %\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Ausentismo %\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Ausentismo por departamento'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    }
+  ]
+}

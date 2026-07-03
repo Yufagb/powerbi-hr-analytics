@@ -1,0 +1,121 @@
+﻿Departamento,Fecha,Promotores,Pasivos,Detractores
+Banca Comercial,2023-07-01,87,136,77
+Atención a Clientes,2023-07-01,47,67,43
+Operaciones,2023-07-01,35,70,36
+Tecnología,2023-07-01,24,52,34
+Riesgos,2023-07-01,25,27,19
+Banca Digital,2023-07-01,18,19,16
+Finanzas,2023-07-01,15,20,15
+Legal y Cumplimiento,2023-07-01,11,12,9
+Recursos Humanos,2023-07-01,9,11,8
+Auditoría,2023-07-01,8,11,7
+Banca Comercial,2023-10-01,100,69,71
+Atención a Clientes,2023-10-01,53,52,49
+Operaciones,2023-10-01,33,59,31
+Tecnología,2023-10-01,29,33,25
+Riesgos,2023-10-01,26,23,21
+Banca Digital,2023-10-01,16,28,18
+Finanzas,2023-10-01,16,24,13
+Legal y Cumplimiento,2023-10-01,15,16,13
+Recursos Humanos,2023-10-01,11,17,10
+Auditoría,2023-10-01,9,12,8
+Banca Comercial,2024-01-01,93,75,62
+Atención a Clientes,2024-01-01,42,103,50
+Operaciones,2024-01-01,55,48,38
+Tecnología,2024-01-01,30,55,29
+Riesgos,2024-01-01,31,28,20
+Banca Digital,2024-01-01,15,30,16
+Finanzas,2024-01-01,19,17,12
+Legal y Cumplimiento,2024-01-01,14,15,9
+Recursos Humanos,2024-01-01,11,11,7
+Auditoría,2024-01-01,9,12,8
+Banca Comercial,2024-04-01,87,104,68
+Atención a Clientes,2024-04-01,52,85,51
+Operaciones,2024-04-01,53,52,36
+Tecnología,2024-04-01,32,47,32
+Riesgos,2024-04-01,24,22,14
+Banca Digital,2024-04-01,13,21,14
+Finanzas,2024-04-01,15,19,9
+Legal y Cumplimiento,2024-04-01,17,16,11
+Recursos Humanos,2024-04-01,11,19,9
+Auditoría,2024-04-01,9,13,6
+Banca Comercial,2024-07-01,101,96,58
+Atención a Clientes,2024-07-01,59,69,48
+Operaciones,2024-07-01,54,51,32
+Tecnología,2024-07-01,31,43,27
+Riesgos,2024-07-01,31,28,20
+Banca Digital,2024-07-01,19,27,15
+Finanzas,2024-07-01,17,18,12
+Legal y Cumplimiento,2024-07-01,14,15,10
+Recursos Humanos,2024-07-01,13,11,8
+Auditoría,2024-07-01,9,12,6
+Banca Comercial,2024-10-01,116,104,58
+Atención a Clientes,2024-10-01,49,65,42
+Operaciones,2024-10-01,52,60,28
+Tecnología,2024-10-01,32,54,27
+Riesgos,2024-10-01,25,22,16
+Banca Digital,2024-10-01,22,25,17
+Finanzas,2024-10-01,16,18,11
+Legal y Cumplimiento,2024-10-01,11,13,8
+Recursos Humanos,2024-10-01,12,12,7
+Auditoría,2024-10-01,9,14,5
+Banca Comercial,2025-01-01,104,78,56
+Atención a Clientes,2025-01-01,48,66,36
+Operaciones,2025-01-01,68,47,35
+Tecnología,2025-01-01,41,47,27
+Riesgos,2025-01-01,29,32,18
+Banca Digital,2025-01-01,20,26,14
+Finanzas,2025-01-01,21,19,10
+Legal y Cumplimiento,2025-01-01,15,19,8
+Recursos Humanos,2025-01-01,18,15,8
+Auditoría,2025-01-01,12,11,7
+Banca Comercial,2025-04-01,123,116,54
+Atención a Clientes,2025-04-01,59,71,31
+Operaciones,2025-04-01,60,61,30
+Tecnología,2025-04-01,27,52,18
+Riesgos,2025-04-01,31,33,17
+Banca Digital,2025-04-01,18,20,11
+Finanzas,2025-04-01,24,22,13
+Legal y Cumplimiento,2025-04-01,12,15,6
+Recursos Humanos,2025-04-01,14,18,7
+Auditoría,2025-04-01,11,15,6
+Banca Comercial,2025-07-01,123,114,53
+Atención a Clientes,2025-07-01,56,58,35
+Operaciones,2025-07-01,66,45,27
+Tecnología,2025-07-01,40,54,22
+Riesgos,2025-07-01,31,36,14
+Banca Digital,2025-07-01,18,23,12
+Finanzas,2025-07-01,23,14,9
+Legal y Cumplimiento,2025-07-01,12,17,5
+Recursos Humanos,2025-07-01,20,14,9
+Auditoría,2025-07-01,11,13,6
+Banca Comercial,2025-10-01,128,103,50
+Atención a Clientes,2025-10-01,61,64,34
+Operaciones,2025-10-01,64,70,28
+Tecnología,2025-10-01,44,68,24
+Riesgos,2025-10-01,28,29,11
+Banca Digital,2025-10-01,22,26,11
+Finanzas,2025-10-01,17,22,7
+Legal y Cumplimiento,2025-10-01,18,20,7
+Recursos Humanos,2025-10-01,14,11,5
+Auditoría,2025-10-01,11,16,4
+Banca Comercial,2026-01-01,101,106,40
+Atención a Clientes,2026-01-01,66,81,30
+Operaciones,2026-01-01,65,50,23
+Tecnología,2026-01-01,33,49,16
+Riesgos,2026-01-01,32,39,11
+Banca Digital,2026-01-01,26,29,10
+Finanzas,2026-01-01,28,27,9
+Legal y Cumplimiento,2026-01-01,24,20,7
+Recursos Humanos,2026-01-01,19,16,8
+Auditoría,2026-01-01,14,9,5
+Banca Comercial,2026-04-01,160,122,42
+Atención a Clientes,2026-04-01,75,53,31
+Operaciones,2026-04-01,58,41,17
+Tecnología,2026-04-01,41,43,15
+Riesgos,2026-04-01,30,27,10
+Banca Digital,2026-04-01,29,27,11
+Finanzas,2026-04-01,26,18,8
+Legal y Cumplimiento,2026-04-01,17,18,6
+Recursos Humanos,2026-04-01,15,14,5
+Auditoría,2026-04-01,11,9,4
